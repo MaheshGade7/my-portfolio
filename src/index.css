@@ -1,0 +1,121 @@
+
+/* Home Section */
+
+.hero-section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background: #0f172a;
+  padding: 100px 0 50px;
+}
+
+.hero-content {
+  padding: 30px;
+}
+
+.welcome-text {
+  color: #38bdf8;
+  font-size: 18px;
+  letter-spacing: 4px;
+  font-weight: bold;
+}
+
+.hero-content h1 {
+  font-size: 55px;
+  font-weight: bold;
+  color: white;
+  margin-bottom: 15px;
+}
+
+.hero-content h1 span {
+  color: #38bdf8;
+}
+
+.hero-content h2 {
+  color: #cbd5e1;
+  font-size: 27px;
+  margin-bottom: 20px;
+}
+
+.hero-description {
+  color: #94a3b8;
+  font-size: 16px;
+  line-height: 1.8;
+  max-width: 600px;
+}
+
+.hero-buttons {
+  margin-top: 30px;
+}
+
+.hero-buttons .btn {
+  padding: 12px 22px;
+  font-weight: 600;
+  border-radius: 8px;
+}
+
+.profile-circle {
+  width: 280px;
+  height: 280px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #0ea5e9, #6366f1);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 80px;
+  font-weight: bold;
+  margin: auto;
+  border: 8px solid #1e293b;
+  box-shadow: 0 0 35px rgba(56, 189, 248, 0.3);
+}
+
+.social-links {
+  display: flex;
+  gap: 25px;
+}
+
+.social-links a {
+  color: #38bdf8;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.social-links a:hover {
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 40px;
+  }
+
+  .hero-content h2 {
+    font-size: 22px;
+  }
+
+  .profile-circle {
+    width: 200px;
+    height: 200px;
+    font-size: 60px;
+    margin-top: 40px;
+  }
+}
+
+/* profile photo */
+
+.profile-circle {
+  width: 280px;
+  height: 280px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 6px solid #38bdf8;
+  box-shadow: 0 0 35px rgba(56, 189, 248, 0.4);
+  margin: auto;
+}
+
+.profile-circle img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
